@@ -1,5 +1,3 @@
-# DriveWire 4
-
 DriveWire 4 is a cross platform I/O server intended to provide disk, serial, networking, printing, midi and other services to an attached Tandy Color Computer or compatible device.
 
 ### Features
