@@ -8,4 +8,4 @@ DriveWire 4 is a cross platform I/O server intended to provide disk, serial, net
 * DriveWire 4 is a 100% compatible drop in replacement for the DriveWire 3 software. The requirements for connecting a CoCo to DriveWire 4 are identical to those for DriveWire 3.
 
 ### Useful Links
-[The Official Repository for DriveWire](https://github.com/boisy/DriveWire?tab=readme-ov-file#history)
+[The Official Repository for DriveWire](https://github.com/boisy/DriveWire)
