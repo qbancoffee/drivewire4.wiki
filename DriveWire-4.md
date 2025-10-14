@@ -8,5 +8,5 @@ DriveWire 4 is a cross platform I/O server intended to provide disk, serial, net
 * DriveWire 4 is a 100% compatible drop in replacement for the DriveWire 3 software. The requirements for connecting a CoCo to DriveWire 4 are identical to those for DriveWire 3.
 
 ### Useful Links
-[The Official Repository for DriveWire](https://github.com/boisy/DriveWire)
-[Play HDB DOS WAV files from your browser](https://qbancoffee.github.io/drivewire4.github.io/hdb-dos/index.html)
+- [The Official Repository for DriveWire](https://github.com/boisy/DriveWire)
+- [Play HDB DOS WAV files from your browser](https://qbancoffee.github.io/drivewire4.github.io/hdb-dos/index.html)
