@@ -9,3 +9,4 @@ DriveWire 4 is a cross platform I/O server intended to provide disk, serial, net
 
 ### Useful Links
 [The Official Repository for DriveWire](https://github.com/boisy/DriveWire)
+[Play HDB DOS WAV files from your browser](https://qbancoffee.github.io/drivewire4.github.io/hdb-dos/index.html)
