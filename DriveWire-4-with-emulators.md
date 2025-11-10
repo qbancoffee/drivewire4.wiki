@@ -3,11 +3,11 @@
 This guide walks you through configuring **DriveWire 4** using the **Simple Configuration Wizard**.  
 The wizard makes it easy to create a working DriveWire 4 setup for use with an emulator.
 
-### Step - 1 Launch DriveWire 4
+Step - 1 Launch DriveWire 4
 
 Start the **DriveWire 4** application.
 
-### Step - 2 Open the Simple Configuration Wizard
+Step - 2 Open the Simple Configuration Wizard
 
 From the **Config** menu, select **Simple Config Wizard...** to begin the setup process.
 
@@ -15,7 +15,7 @@ From the **Config** menu, select **Simple Config Wizard...** to begin the setup 
   <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_config_menu_wizard_selection.png" width="600" alt="DriveWire 4 Config Menu Wizard Selection">
 </p>
 
-### Step - 3 Begin the Wizard
+Step - 3 Begin the Wizard
 
 When the configuration wizard dialog appears, click **Next**.
 
@@ -23,7 +23,7 @@ When the configuration wizard dialog appears, click **Next**.
   <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_main.png" width="500" alt="DriveWire 4 Wizard Main Screen">
 </p>
 
-### Step - 4 Select Device Type
+Step - 4 Select Device Type
 
 Choose **Emulator or other TCP/IP** from the device selection dialog, then click **Next**.
 
@@ -31,7 +31,7 @@ Choose **Emulator or other TCP/IP** from the device selection dialog, then click
   <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_selection.png" width="500" alt="DriveWire 4 Wizard Device Selection">
 </p>
 
-### Step - 5 — Configure Server Mode
+Step - 5 — Configure Server Mode
 
 Select **Use Server Mode (Listen on port:)** and confirm the port number is set to **65504**.  
 You may change this to another port if desired. Click **Next** when finished.
@@ -40,7 +40,7 @@ You may change this to another port if desired. Click **Next** when finished.
   <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_tcpip_server_mode.png" width="500" alt="DriveWire 4 TCP/IP Server Mode">
 </p>
 
-### Step - 6 MIDI Configuration
+Step - 6 MIDI Configuration
 
 Choose whether to **Enable virtual MIDI by default**, then click **Next**.
 
@@ -48,7 +48,7 @@ Choose whether to **Enable virtual MIDI by default**, then click **Next**.
   <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_midi.png" width="500" alt="DriveWire 4 MIDI Configuration">
 </p>
 
-### Step - 7 Printing Options
+Step - 7 Printing Options
 
 Select your preferred **default printing option**, then click **Next**.
 
@@ -56,7 +56,7 @@ Select your preferred **default printing option**, then click **Next**.
   <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_coco_prints.png" width="500" alt="DriveWire 4 Printing Options">
 </p>
 
-### Step - 8 Complete the Setup
+Step - 8 Complete the Setup
 
 DriveWire 4 is now configured for use with an emulator.  
 Click **Finish** to complete the setup process.
