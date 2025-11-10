@@ -71,5 +71,12 @@ Click **Finish** to complete the setup process.
 
 
 
-### XRoar
+### Configuring XRoar for use with DriveWire 4
+Fully configuring XRoar is beyond the scope of this quick start guide. This is written assuming the emulator is already installed and functional. The [XRoar manual](https://www.6809.org.uk/xroar/doc/xroar.shtml) is available online. For this example XRoar will be emulating a Tandy Color Computer 3. 
+
+### Step - 1 Start XRoar
+
+
+
+
 ### OVCC
