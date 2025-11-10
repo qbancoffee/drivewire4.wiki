@@ -1,6 +1,9 @@
 
 ### Setting up DriveWire 4 for use with an emulator
+We will use the DriveWire 4 Simple Configuration Wizard. The wizard will help you create a working DriveWire 4 configuration for use with an emulator.
+
 - Start DriveWire 4  
+
 - From the Config menu select **Simple Config Wizard...** to start the configuration wizard.
 <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_config_menu_wizard_selection.png" width="600">
 
