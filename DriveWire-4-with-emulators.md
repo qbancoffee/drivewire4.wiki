@@ -1,7 +1,17 @@
 ## Setting Up DriveWire 4 for Use with an Emulator
 
-This guide walks you through configuring **DriveWire 4** using the **Simple Configuration Wizard**.  
-The wizard makes it easy to create a working DriveWire 4 setup for use with an emulator.
+### Why Use DriveWire 4 with an Emulator
+
+Using **DriveWire 4** with an emulator provides a flexible and powerful way to
+replicate the complete experience of a Color Computer (CoCo) or other supported
+systems without requiring the original hardware. It allows seamless access to
+virtual disk drives, printers, and MIDI devices directly through your PC’s file
+system and network. With DriveWire’s server mode, you can easily share files,
+test software, and simulate peripheral hardware, all while benefiting from the
+emulator’s speed, convenience, and modern integration. This makes it ideal for
+development, preservation, and hobbyist experimentation offering the best of
+both vintage computing and modern usability.
+
 
 **Step - 1** Launch DriveWire 4
 
