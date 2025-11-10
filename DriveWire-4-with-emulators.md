@@ -1,2 +1,20 @@
-Xroar
-OVCC
+
+### Setting up DriveWire 4 for use with an emulator
+- Start DriveWire 4  
+- From the Config menu select **Simple Config Wizard...** to start the configuration wizard.
+<img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_config_menu_wizard_selection.png" width="600">
+
+- Click next When the configuration wizard dialog appears.
+
+<img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_main.png" width="300">
+
+- Select **Emulator or other TCP/IP** from the device selection dialog and click **Next**.
+<img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_selection.png" width="300">
+ 
+- Select **Use Server Mode Listen on port:** 65504 or change the port number if you wish to use another port. Click on **Next** when finsihed.
+<img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_tcpip_server_mode.png" width="300">
+
+
+
+### XRoar
+### OVCC
