@@ -1,30 +1,71 @@
+## Setting Up DriveWire 4 for Use with an Emulator
 
-### Setting up DriveWire 4 for use with an emulator
-We will use the DriveWire 4 Simple Configuration Wizard. The wizard will help you create a working DriveWire 4 configuration for use with an emulator.
+This guide walks you through configuring **DriveWire 4** using the **Simple Configuration Wizard**.  
+The wizard makes it easy to create a working DriveWire 4 setup for use with an emulator.
 
-- Start DriveWire 4  
+### Step - 1 Launch DriveWire 4
 
-- From the Config menu select **Simple Config Wizard...** to start the configuration wizard.
-<img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_config_menu_wizard_selection.png" width="600">
+Start the **DriveWire 4** application.
 
-- Click next When the configuration wizard dialog appears.
+### Step - 2 Open the Simple Configuration Wizard
 
-<img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_main.png" width="300">
+From the **Config** menu, select **Simple Config Wizard...** to begin the setup process.
 
-- Select **Emulator or other TCP/IP** from the device selection dialog and click **Next**.
-<img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_selection.png" width="300">
- 
-- Select **Use Server Mode Listen on port:** 65504 or change the port number if you wish to use another port. Click on **Next** when finsihed.
-<img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_tcpip_server_mode.png" width="300">
+<p align="center">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_config_menu_wizard_selection.png" width="600" alt="DriveWire 4 Config Menu Wizard Selection">
+</p>
 
-- Select whether or not you want to **Enable virtual MIDI by default** then click **Next**.
-<img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_midi.png" width="300">
+### Step - 3 Begin the Wizard
 
-- Select which default printing option you would like to use. and click **Next**
-<img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_coco_prints.png" width="300">
+When the configuration wizard dialog appears, click **Next**.
 
-- DriveWire 4 is now setup for use with an EMulator. Click on **Finish** to complete the process.
-<img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_selection_finish.png" width="300">
+<p align="center">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_main.png" width="300" alt="DriveWire 4 Wizard Main Screen">
+</p>
+
+### Step - 4 Select Device Type
+
+Choose **Emulator or other TCP/IP** from the device selection dialog, then click **Next**.
+
+<p align="center">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_selection.png" width="300" alt="DriveWire 4 Wizard Device Selection">
+</p>
+
+### Step - 5 — Configure Server Mode
+
+Select **Use Server Mode (Listen on port:)** and confirm the port number is set to **65504**.  
+You may change this to another port if desired. Click **Next** when finished.
+
+<p align="center">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_tcpip_server_mode.png" width="300" alt="DriveWire 4 TCP/IP Server Mode">
+</p>
+
+### Step - 6 MIDI Configuration
+
+Choose whether to **Enable virtual MIDI by default**, then click **Next**.
+
+<p align="center">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_midi.png" width="300" alt="DriveWire 4 MIDI Configuration">
+</p>
+
+### Step - 7 Printing Options
+
+Select your preferred **default printing option**, then click **Next**.
+
+<p align="center">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_coco_prints.png" width="300" alt="DriveWire 4 Printing Options">
+</p>
+
+### Step - 8 Complete the Setup
+
+DriveWire 4 is now configured for use with an emulator.  
+Click **Finish** to complete the setup process.
+
+<p align="center">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_selection_finish.png" width="300" alt="DriveWire 4 Wizard Finish Screen">
+</p>
+
+
 
 
 
