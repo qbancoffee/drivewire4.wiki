@@ -53,7 +53,7 @@ Choose whether to **Enable virtual MIDI by default**, then click **Next**.
 Select your preferred **default printing option**, then click **Next**.
 
 <p align="center">
-  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_coco_prints.png" width="300" alt="DriveWire 4 Printing Options">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_coco_prints.png" width="500" alt="DriveWire 4 Printing Options">
 </p>
 
 ### Step - 8 Complete the Setup
@@ -62,7 +62,7 @@ DriveWire 4 is now configured for use with an emulator.
 Click **Finish** to complete the setup process.
 
 <p align="center">
-  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_selection_finish.png" width="300" alt="DriveWire 4 Wizard Finish Screen">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_selection_finish.png" width="500" alt="DriveWire 4 Wizard Finish Screen">
 </p>
 
 
@@ -75,8 +75,10 @@ Click **Finish** to complete the setup process.
 Fully configuring XRoar is beyond the scope of this quick start guide. This is written assuming the emulator is already installed and functional. The [XRoar manual](https://www.6809.org.uk/xroar/doc/xroar.shtml) is available online. For this example XRoar will be emulating a Tandy Color Computer 3. 
 
 ### Step - 1 Start XRoar
-
-
+For XRoar to be able to communicate with DriveWire 4 it must be able to load HDB DOS with Becker Port support. Make sure that the file **hdbdw3bck.rom** is located in the XRoar default directory or in the current working directory. 
+<p align="center">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/xroar_start.png" width="500">
+</p>
 
 
 ### OVCC
