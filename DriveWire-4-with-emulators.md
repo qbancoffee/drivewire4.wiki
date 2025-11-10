@@ -20,7 +20,7 @@ From the **Config** menu, select **Simple Config Wizard...** to begin the setup 
 When the configuration wizard dialog appears, click **Next**.
 
 <p align="center">
-  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_main.png" width="300" alt="DriveWire 4 Wizard Main Screen">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_main.png" width="500" alt="DriveWire 4 Wizard Main Screen">
 </p>
 
 ### Step - 4 Select Device Type
@@ -28,7 +28,7 @@ When the configuration wizard dialog appears, click **Next**.
 Choose **Emulator or other TCP/IP** from the device selection dialog, then click **Next**.
 
 <p align="center">
-  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_selection.png" width="300" alt="DriveWire 4 Wizard Device Selection">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_selection.png" width="500" alt="DriveWire 4 Wizard Device Selection">
 </p>
 
 ### Step - 5 — Configure Server Mode
@@ -37,7 +37,7 @@ Select **Use Server Mode (Listen on port:)** and confirm the port number is set 
 You may change this to another port if desired. Click **Next** when finished.
 
 <p align="center">
-  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_tcpip_server_mode.png" width="300" alt="DriveWire 4 TCP/IP Server Mode">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_tcpip_server_mode.png" width="500" alt="DriveWire 4 TCP/IP Server Mode">
 </p>
 
 ### Step - 6 MIDI Configuration
@@ -45,7 +45,7 @@ You may change this to another port if desired. Click **Next** when finished.
 Choose whether to **Enable virtual MIDI by default**, then click **Next**.
 
 <p align="center">
-  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_midi.png" width="300" alt="DriveWire 4 MIDI Configuration">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_midi.png" width="500" alt="DriveWire 4 MIDI Configuration">
 </p>
 
 ### Step - 7 Printing Options
