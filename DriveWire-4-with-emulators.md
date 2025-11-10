@@ -1,7 +1,5 @@
 ## Setting Up DriveWire 4 for Use with an Emulator
 
-### Why Use DriveWire 4 with an Emulator
-
 Using **DriveWire 4** with an emulator provides a flexible and powerful way to
 replicate the complete experience of a Color Computer (CoCo) or other supported
 systems without requiring the original hardware. It allows seamless access to
@@ -21,7 +19,7 @@ Start the **DriveWire 4** application.
 
 From the **Config** menu, select **Simple Config Wizard...** to begin the setup process.
 
-<p align="center">
+<p align="left">
   <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_config_menu_wizard_selection.png" width="600" alt="DriveWire 4 Config Menu Wizard Selection">
 </p>
 
