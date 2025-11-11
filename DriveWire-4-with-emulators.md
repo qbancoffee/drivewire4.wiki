@@ -111,4 +111,9 @@ After a hard reset, XRoar will load **DISK EXTENDED COLOR BASIC 2.1**  **HDB-DOS
   <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/xroar_hdbdos_becker.png" width="500">
 </p>
 
+**Step - 4**
+
+Start DriveWire 4 and load a something into **Drive 0** for this test we will load **Roboattack**. Select column 0 in the DriveWire 4 table by simply clicking on the row or by inserting the number in the row selector field down in the upper right hand part of the DW web Browser. From the Bookmarks pane on the left select **Software Websites** and then select **Curtis Boyle's Games Site** and Click on **R**. From here scroll until you find Roboattack.
+
+**[Robottack](http://www.lcurtisboyle.com/nitros9/robottack.html) (includes download!) (Coco 1/2/3)**
 ### OVCC
