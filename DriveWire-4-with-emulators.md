@@ -113,6 +113,8 @@ After a hard reset, XRoar will load **DISK EXTENDED COLOR BASIC 2.1**  **HDB-DOS
 
 XRoar is now ready to use DriveWire 4. XRoar will use the default ip address 127.0.0.1 and the default port 65504. If you selected a different port when configuring DriveWire 4 then you will have to adjust XRoar accordingly. Read the [XRoar documentation](https://www.6809.org.uk/xroar/doc/xroar.shtml) on how to use a different port.
 
+[Read here](https://github.com/qbancoffee/drivewire4/wiki/Inserting-Disks#inserting-a-disk) to insert a disk into a drive to start using DriveWire 4
+
 
 
 
