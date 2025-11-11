@@ -84,7 +84,7 @@ Fully configuring XRoar is beyond the scope of this quick start guide. This is w
 
 **Step - 1** Start XRoar
 
-For XRoar to be able to communicate with DriveWire 4 it must be able to load HDB DOS with Becker Port support. Make sure that the file **hdbdw3bck.rom** is located in the roms folder in the XRoar home directory for your system or in the current working directory. On my linux computer it is located at $HOME/.xroar/roms
+For XRoar to be able to communicate with DriveWire 4 it must be able to load HDB DOS with Becker Port support. Make sure that the file **hdbdw3bck.rom** is located in the **roms** folder in the XRoar home directory for your system or in the current working directory. On my linux computer it is located at **$HOME/.xroar/roms**
 
 <p align="center">
   <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/xroar_start.png" width="500">
