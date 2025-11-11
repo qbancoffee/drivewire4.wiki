@@ -73,6 +73,7 @@ Click **Finish** to complete the setup process.
   <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_wizard_selection_finish.png" width="500" alt="DriveWire 4 Wizard Finish Screen">
 </p>
 
+In order to use DriveWire 4 a disk must be inserted into one of it's virtual drives. [Read here](https://github.com/qbancoffee/drivewire4/wiki/Inserting-Disks#inserting-a-disk) on how to insert a disk and have DriveWire 4 ready for testing.
 
 
 
