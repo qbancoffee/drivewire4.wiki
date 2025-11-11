@@ -7,7 +7,7 @@ internet using the **DW Web Browser**.
 To begin, start **DriveWire 4**. In this example, we’ll insert a disk into
 **Drive 0** and load the game **Roboattack**.
 
-Select column **0** in the DriveWire 4 table either by clicking on the row
+Select row **0** in the DriveWire 4 table either by clicking on the row
 or by entering the number in the **row selector field** located in the upper
 right-hand corner of the DW Web Browser.
 
