@@ -74,11 +74,7 @@ Click **Finish** to complete the setup process.
 
 DriveWire 4 is now configured for use with an emulator but in order to use DriveWire 4, at least one disk must be inserted into one of it's virtual drives. [Read here](https://github.com/qbancoffee/drivewire4/wiki/Inserting-Disks#inserting-a-disk) on how to insert a disk and have DriveWire 4 ready for testing.
 
-
-
-
-
-
+---
 ### Configuring XRoar for use with DriveWire 4
 Fully configuring XRoar is beyond the scope of this quick start guide. This is written assuming the emulator is already installed and functional. The [XRoar manual](https://www.6809.org.uk/xroar/doc/xroar.shtml) is available online. For this example XRoar will be emulating a Tandy Color Computer 3. 
 
@@ -113,7 +109,9 @@ After a hard reset, XRoar will load **DISK EXTENDED COLOR BASIC 2.1**  **HDB-DOS
 
 XRoar is now ready to use DriveWire 4. XRoar will use the default ip address 127.0.0.1 and the default port 65504. If you selected a different port when configuring DriveWire 4 then you will have to adjust XRoar accordingly. Read the [XRoar documentation](https://www.6809.org.uk/xroar/doc/xroar.shtml) on how to use a different port.
 
-## Testing XRoar and DriveWire 4
+---
+
+### Testing XRoar and DriveWire 4
 
 DriveWire 4 and XRoar should both now be configured to communicate with each other via the Becker Port. 
 
@@ -147,6 +145,6 @@ The game should now start.
   <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_xroar_roboattack.png" width="600">
 </p>
 
-
+---
 
 ### OVCC
