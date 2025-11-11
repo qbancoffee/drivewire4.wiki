@@ -113,7 +113,39 @@ After a hard reset, XRoar will load **DISK EXTENDED COLOR BASIC 2.1**  **HDB-DOS
 
 XRoar is now ready to use DriveWire 4. XRoar will use the default ip address 127.0.0.1 and the default port 65504. If you selected a different port when configuring DriveWire 4 then you will have to adjust XRoar accordingly. Read the [XRoar documentation](https://www.6809.org.uk/xroar/doc/xroar.shtml) on how to use a different port.
 
+## Testing XRoar and DriveWire 4
 
+DriveWire 4 and XRoar should both now be configured to communicate with each other via the Becker Port. 
+
+**Step - 1**
+
+From XRoar type the command **DIR** and hit **ENTER**. You should see **ROBOTACK.BIN** listed.
+
+<p align="center">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_xroar_talking.png" width="600">
+</p>
+
+**Step - 2**
+
+From XRoar type the command **LOADM "ROBOTACK.BIN"** and press **ENTER**
+
+<p align="center">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_xroar_loadm.png" width="600">
+</p>
+
+**Step - 3**
+
+From XRoar type the command **EXEC** and press **ENTER**. This will start the game.
+
+<p align="center">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_xroar_exec.png" width="600">
+</p>
+
+The game should now start.
+
+<p align="center">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_xroar_roboattack.png" width="600">
+</p>
 
 
 
