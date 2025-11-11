@@ -84,10 +84,31 @@ Fully configuring XRoar is beyond the scope of this quick start guide. This is w
 
 **Step - 1** Start XRoar
 
-For XRoar to be able to communicate with DriveWire 4 it must be able to load HDB DOS with Becker Port support. Make sure that the file **hdbdw3bck.rom** is located in the XRoar default directory or in the current working directory. 
+For XRoar to be able to communicate with DriveWire 4 it must be able to load HDB DOS with Becker Port support. Make sure that the file **hdbdw3bck.rom** is located in the roms folder in the XRoar home directory for your system or in the current working directory. On my linux computer it is located at $HOME/.xroar/roms
+
 <p align="center">
   <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/xroar_start.png" width="500">
 </p>
 
+**Step - 2**
+From the **Hardware** menu select **Cartridge** then select **RS-DOS with becker port**
+
+<p align="center">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/xroar_select_becker.png" width="500">
+</p>
+
+**Step - 3**
+
+From the **Hardware** menu select **Hard reset**
+
+<p align="center">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/xroar_hard_reset.png" width="500">
+</p>
+
+After a hard reset, XRoar will load **DISK EXTENDED COLOR BASIC 2.1**  **HDB-DOS 1.4 BECKER COCO 2**
+
+<p align="center">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/xroar_hdbdos_becker.png" width="500">
+</p>
 
 ### OVCC
