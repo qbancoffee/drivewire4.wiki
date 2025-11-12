@@ -235,7 +235,7 @@ Select Under **DOS Image** select **External Rom Image** in order to load a ROM 
 
 **Step - 11**
 
-Make sure DriveWire 4 is started and a disk inserted into drive 0. From the **File** menu click on **Hard Reset** 
+OVCC is configured and ready to communicate with DriveWire 4 using the Becker Port. Make sure DriveWire 4 is started and a disk inserted into drive 0. From the **File** menu click on **Hard Reset** 
 
 <p align="center">
   <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_ovcc_hard_reset.png" width="500">
@@ -252,36 +252,36 @@ After a hard reset, OVCC will load **DISK EXTENDED COLOR BASIC 2.1**  **HDB-DOS 
 </p>
 
 
-### Testing XRoar and DriveWire 4
+### Testing OVCC and DriveWire 4
 
-DriveWire 4 and XRoar should both now be configured to communicate with each other via the Becker Port. 
+DriveWire 4 and OVCC should both now be configured to communicate with each other via the Becker Port. 
 
 **Step - 1**
 
-From XRoar type the command **DIR** and hit **ENTER**. You should see **ROBOTACK.BIN** listed.
+From OVCC type the command **DIR** and hit **ENTER**. You should see **ROBOTACK.BIN** listed.
 
 <p align="center">
-  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_xroar_talking.png" width="600">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_ovcc_talking.png" width="600">
 </p>
 
 **Step - 2**
 
-From XRoar type the command **LOADM "ROBOTACK.BIN"** and press **ENTER**
+From OVCC type the command **LOADM "ROBOTACK.BIN"** and press **ENTER**
 
 <p align="center">
-  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_xroar_loadm.png" width="600">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_ovcc_loadm.png" width="600">
 </p>
 
 **Step - 3**
 
-From XRoar type the command **EXEC** and press **ENTER**. This will start the game.
+From OVCC type the command **EXEC** and press **ENTER**. This will start the game.
 
 <p align="center">
-  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_xroar_exec.png" width="600">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_ovcc_exec.png" width="600">
 </p>
 
 The game should now start.
 
 <p align="center">
-  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_xroar_roboattack.png" width="600">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_ovcc_roboattack_loaded.png" width="600">
 </p>
