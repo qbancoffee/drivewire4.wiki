@@ -147,4 +147,76 @@ The game should now start.
 
 ---
 
-### OVCC
+### Configuring OVCC for use with DriveWire 4
+Fully configuring OVCC is beyond the scope of this quick start guide. This is written assuming the emulator is already installed and functional. OVCC does not have a user guide but the [VCC user guide](https://github.com/VCCE/VCC/wiki/UserGuide) is available online. 
+
+**Step - 1** 
+Start OVCC
+
+<p align="center">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_ovcc_main.png" width="500">
+</p>
+
+**Step - 2**
+From the **Hardware** menu select **Cartridge** then select **Load Cart** Find and select **libmpi.so** to emulate an MPI.
+<p align="center">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_ovcc_load_cart.png" width="500">
+</p>
+
+**Step - 3**
+From the **Cartridge** menu select **MPI Slot 4** Find and select **libbecker.so** in order to load the Becker port. 
+
+<p align="center">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_ovcc_insert_becker.png" width="500">
+</p>
+
+**Step - 4**
+From the **Cartridge port** select **MPI Config**
+
+<p align="center">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_ovcc_mpi_config_select.png" width="500">
+</p>
+
+**Step - 5**
+Make sure **Slot Select** is set to **1** and click on  **OK**
+
+<p align="center">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_ovcc_mpi_config_slot_select.png" width="500">
+</p>
+
+
+---
+
+### Testing XRoar and DriveWire 4
+
+DriveWire 4 and XRoar should both now be configured to communicate with each other via the Becker Port. 
+
+**Step - 1**
+
+From XRoar type the command **DIR** and hit **ENTER**. You should see **ROBOTACK.BIN** listed.
+
+<p align="center">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_xroar_talking.png" width="600">
+</p>
+
+**Step - 2**
+
+From XRoar type the command **LOADM "ROBOTACK.BIN"** and press **ENTER**
+
+<p align="center">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_xroar_loadm.png" width="600">
+</p>
+
+**Step - 3**
+
+From XRoar type the command **EXEC** and press **ENTER**. This will start the game.
+
+<p align="center">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_xroar_exec.png" width="600">
+</p>
+
+The game should now start.
+
+<p align="center">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_xroar_roboattack.png" width="600">
+</p>
