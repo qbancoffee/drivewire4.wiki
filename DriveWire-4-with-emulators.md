@@ -158,7 +158,7 @@ Start OVCC
 </p>
 
 **Step - 2**
-From the **Hardware** menu select **Cartridge** then select **Load Cart** Find and select **libmpi.so** to emulate an MPI.
+From the **Hardware** menu select **Cartridge** then select **Load Cart** and click Insert. Find and select **libmpi.so** to emulate an MPI.
 <p align="center">
   <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_ovcc_load_cart.png" width="500">
 </p>
@@ -184,6 +184,12 @@ Make sure **Slot Select** is set to **1** and click on  **OK**
   <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_ovcc_mpi_config_slot_select.png" width="500">
 </p>
 
+**Step - 6**
+From the **Cartridge** menu select **MPI Slot 1** and click Insert. Find and select **libfd502.so** in order to emulate a floppy disk controller in slot 1.
+
+<p align="center">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_ovcc_mpi_config_slot_select.png" width="500">
+</p>
 
 ---
 
