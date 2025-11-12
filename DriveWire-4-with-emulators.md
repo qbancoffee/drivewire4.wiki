@@ -235,7 +235,7 @@ Select Under **DOS Image** select **External Rom Image** in order to load a ROM 
 
 **Step - 11**
 
-OVCC is configured and ready to communicate with DriveWire 4 using the Becker Port. Make sure DriveWire 4 is started and a disk inserted into drive 0. From the **File** menu click on **Hard Reset** 
+OVCC is now ready to use DriveWire 4. OVCC will use the default ip address 127.0.0.1 and the default port 65504. If you selected a different port when configuring DriveWire 4 then you will have to adjust OVCC accordingly. Read the [VCC User Guide](https://github.com/VCCE/VCC/wiki/UserGuide) for additional information. To test OVCC, make sure DriveWire 4 is started and a disk inserted into drive 0. From the **File** menu click on **Hard Reset** 
 
 <p align="center">
   <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_ovcc_hard_reset.png" width="500">
