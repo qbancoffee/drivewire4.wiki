@@ -175,13 +175,33 @@ From the **Cartridge** menu select **MPI Slot 4** Find and select **libbecker.so
 
 **Step - 4**
 
+From the **Cartridge** menu select **Config DW Server**.
+
+<p align="center">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_ovcc_config_dw_server.png" width="500">
+</p>
+
+---
+
+**Step - 5**
+
+Set the Server Address to **127.0.0.1** and set the Sever Port to **65504**
+
+<p align="center">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_ovcc_dw_server_ip_port.png" width="500">
+</p>
+
+---
+
+**Step - 6**
+
 From the **Cartridge port** select **MPI Config**
 
 <p align="center">
   <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_ovcc_mpi_config_select.png" width="500">
 </p>
 
-**Step - 5**
+**Step - 7**
 
 Make sure **Slot Select** is set to **1** and click on  **OK**
 
@@ -189,7 +209,7 @@ Make sure **Slot Select** is set to **1** and click on  **OK**
   <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_ovcc_mpi_config_slot_select.png" width="500">
 </p>
 
-**Step - 6**
+**Step - 8**
 
 From the **Cartridge** menu select **MPI Slot 1** and click Insert. Find and select **libfd502.so** in order to emulate a floppy disk controller in slot 1.
 
@@ -197,7 +217,7 @@ From the **Cartridge** menu select **MPI Slot 1** and click Insert. Find and sel
   <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_ovcc_mpi_slot1_floppy.png" width="500">
 </p>
 
-**Step - 7**
+**Step - 9**
 
 From the **Cartridge** menu select **FD-502 Config** 
 
@@ -205,7 +225,7 @@ From the **Cartridge** menu select **FD-502 Config**
   <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_ovcc_mpi_fd-502_config.png" width="500">
 </p>
 
-**Step - 8**
+**Step - 10**
 
 Select Under **DOS Image** select **External Rom Image** in order to load a ROM of a DOS Image. At the bottom of the dialog click on **Browse** , find and select **hdbdw3bck.rom** and click on ok.
 
@@ -213,17 +233,24 @@ Select Under **DOS Image** select **External Rom Image** in order to load a ROM 
   <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_ovcc_mpi_fd-502_config_select_rom.png" width="500">
 </p>
 
-**Step - 9**
+**Step - 11**
 
-Select Under **DOS Image** select **External Rom Image** in order to load a ROM of a DOS Image. At the bottom of the dialog click on **Browse** , find and select **hdbdw3bck.rom** and click on ok.
+Make sure DriveWire 4 is started and a disk inserted into drive 0. From the **File** menu click on **Hard Reset** 
 
 <p align="center">
-  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_ovcc_mpi_fd-502_config_select_rom.png" width="500">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_ovcc_hard_reset.png" width="500">
 </p>
 
 
+**Step - 11**
 
----
+After a hard reset, OVCC will load **DISK EXTENDED COLOR BASIC 2.1**  **HDB-DOS 1.4 BECKER COCO 2**
+
+
+<p align="center">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/drivewire4_ovcc_hdb-dos.png" width="600">
+</p>
+
 
 ### Testing XRoar and DriveWire 4
 
