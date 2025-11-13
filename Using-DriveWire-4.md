@@ -62,7 +62,10 @@ HDBDOSMode uses the sector number contained in each request sent from HDBDOS, no
 
 **HDBDOSMode:**  
 
-![HDBDOS DW4](hdbdos_dw4.jpg)
+
+<p align="left">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/Hdbdos_dw4.jpg" width="500">
+</p>
 
 ### Copying disks between real floppies and DriveWire disks
 HDBDOS allows you to access real floppy drives using the `DRIVE OFF` command. This allows access to real drives 0–3 and still provides DriveWire drives 4–255.  
