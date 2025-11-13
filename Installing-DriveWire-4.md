@@ -31,7 +31,7 @@ DriveWire 4 has been tested and verified on the following operating systems and 
 - If connecting to an emulator: communication is done via the **Becker port**; a physical serial port is not required.
 
 ### Software
-- DriveWire 4 Server (available from [GitHub releases](https://github.com/qbancoffee/drivewire4/releases))
+- DriveWire 4 (available from [GitHub releases](https://github.com/qbancoffee/drivewire4/releases))
 
 > Important: DriveWire 4 does not require system-wide Java.  
 > If the included installer is used, a private JRE is copied for DriveWire 4.  
@@ -52,14 +52,24 @@ DriveWire 4 has been tested and verified on the following operating systems and 
 ### Linux (x86_64 / aarch64 / Raspberry Pi)
 1. Extract the `.zip` file.  
 2. Open a terminal and navigate to the extracted folder.  
-3. Run the BASH installer:
+3. Make the BASH installer executable:
+   ```bash
+   chmod +x install_linux
+4. Run the BASH installer:
    ```bash
    ./install_linux
+
+The default install directory for DriveWire 4 will be in your home directory in **drive_wire_4_java**
+The installer will take a location as a parameter. For example, if you wanted to install DriveWire 4 in DW4 in your home directory, you would issue the following.
+
+    ```bash
+    ./install_linux $HOME/DW4
+
 
 ### Windows 10 / 11
 
 1. Extract the `.zip` file.
-2. Run the included batch file installer:
+2. Run the included batch file installer from the command prompt or by double clicking on it:
    ```bat
    install_drivewire4.bat
 
