@@ -138,6 +138,12 @@ Command abbreviations: `dw d i 3` = `dw disk insert 3`.
 ## Ports
 DriveWire 4 supports many TCP ports. Avoid ports <1024 unless necessary.
 
+<p align="left">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/DW4Ports.png" width="800">
+</p>
+
+
+
 ### Server ports
 `UIPort` (default 6800) is used for communication with UI clients:
 
