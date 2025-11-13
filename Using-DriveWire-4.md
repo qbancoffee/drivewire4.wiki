@@ -10,8 +10,10 @@ The DriveWire server can provide any number of instances. Each instance supports
 
 There are multiple interfaces which can be used to configure and control these services. The most basic tool for these tasks is the OS-9 command `dw` which comes on a DriveWire bootable NitrOS-9 image and can be found in the DriveWire CVS repository in source form. If you prefer to manage DriveWire from a PC, you can use the DriveWire 4 User Interface, a GUI that runs on modern computers.
 
-![DriveWire Server Block](drivewireserver block.jpg)
 
+<p align="left">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/Drivewireserver_block.jpg" width="500">
+</p>
 ## Disk Buffers
 When you insert a disk into one of DriveWire's drives, the contents of the source image are read into a buffer. All reads and writes done from the CoCo operate on the buffer contents, not directly on the source. This is similar to how applications such as word processors work: you load a file into the word processor and make changes to an in-memory copy of the document. 
 
