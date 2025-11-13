@@ -14,6 +14,7 @@ There are multiple interfaces which can be used to configure and control these s
 <p align="left">
   <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/Drivewireserver_block.jpg" width="500">
 </p>
+
 ## Disk Buffers
 When you insert a disk into one of DriveWire's drives, the contents of the source image are read into a buffer. All reads and writes done from the CoCo operate on the buffer contents, not directly on the source. This is similar to how applications such as word processors work: you load a file into the word processor and make changes to an in-memory copy of the document. 
 
@@ -21,7 +22,10 @@ Similar to a word processor's "auto save" function, DriveWire will periodically 
 
 This diagram displays how the various disk settings affect the operation of the buffers. These settings can be specified using the GUI, using various `dw disk` commands, or stored along with a source path in a disk set.  
 
-![DriveWire Buffer](dw_buffer.gif)
+
+<p align="left">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/Dw_buffer.gif" width="500">
+</p>
 
 ## The `dw` command
 The `dw` utility runs in OS-9 and can be found on the latest NitrOS-9 disks for DriveWire. The subcommands and options available in `dw` provide many informational displays and give you a way to configure every aspect of DriveWire operation right from your CoCo. 
@@ -41,7 +45,10 @@ DriveWire 4 defaults to identical behavior.
 
 **DW3/Default mode:**  
 
-![HDBDOS DW3](hdbdos_dw3.gif)
+
+<p align="left">
+  <img src="https://github.com/qbancoffee/drivewire4/blob/main/images/Hdbdos_dw3.gif" width="500">
+</p>
 
 DriveWire 3 and HDBDOS together made some tasks difficult, like copying data between two different `.dsk` files. To make these tasks easier, DriveWire 4 has an alternate mode that can be enabled by specifying:
 
