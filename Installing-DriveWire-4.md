@@ -50,6 +50,15 @@ DriveWire 4 has been tested and verified on the following operating systems and 
 ---
 
 ### Linux (x86_64 / aarch64 / Raspberry Pi)
+
+NOTE: BEFORE STARTING DRIVEWIRE 4 MAKE SURE THE SWT WEBKIT LIBRARY IS INSTALLED. IF YOU START DRIVEWIRE 4 WITHOUT THIS LIBRARY IT WILL CORRUPT THE INSTALLATION AND WILL BEHAVE ABNORMALLY. INSTALLING THE LIBRARY WILL NOT FIX THE INSTALLATION, YOU WILL HAVE TO REINSTALL DRIVEWIRE 4 AGAIN.
+
+on debian based systems like Ubuntu and raspian, you can install it with the following command.
+
+```bash
+sudo apt install libswt-webkit-gtk-4-jni
+``` 
+
 1. Extract the `.zip` file.  
 2. Open a terminal and navigate to the extracted folder.  
 3. Make the BASH installer executable:
