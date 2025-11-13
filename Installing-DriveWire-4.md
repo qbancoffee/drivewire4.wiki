@@ -59,8 +59,8 @@ DriveWire 4 has been tested and verified on the following operating systems and 
    ```bash
    ./install_linux
 
-The default install directory for DriveWire 4 will be in your home directory in **drive_wire_4_java**
-The installer will take a location as a parameter. For example, if you wanted to install DriveWire 4 in DW4 in your home directory, you would issue the following.
+The default install directory for DriveWire 4 will be in your home directory in **drive_wire_4_java** however, 
+if you wish to install DriveWire 4 in a different location, the installer will take a location as a parameter. For example, if you wanted to install DriveWire 4 in a foldernamed DW4 inside your home directory, you would issue the following.
 
     ```bash
     ./install_linux $HOME/DW4
