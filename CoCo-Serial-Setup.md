@@ -1,12 +1,12 @@
-# Configuring DriveWire 4 for Use With a CoCo Over a Serial Port (Windows)
+# Configuring DriveWire 4 for Use With a CoCo Over a Serial Port
 
-These instructions describe how to configure DriveWire 4 to communicate with a Tandy/Radio Shack Color Computer 3 using a standard serial connection on Windows 10 or Windows 11. These instructions should work with a CoCo 1 or a CoCo 2
+These instructions describe how to configure DriveWire 4 to communicate with a Tandy/Radio Shack Color Computer 3 using a standard serial connection on Windows 10 or Windows 11. The steps are the same for serial ports on linux and will work with a CoCo 1 or a CoCo 2
 
 ## Prerequisites
-- DriveWire 4 installed and working on Windows  
+- DriveWire 4 installed and working 
 - A functioning USB-to-Serial adapter or real serial port  
 - A physical CoCo 3 with a DriveWire-compatible serial cable  
-- The correct COM port visible in Windows Device Manager  
+- The correct COM port (ttySx or ttyUSBx on linux) visible in Windows Device Manager  
 
 ---
 
@@ -29,10 +29,10 @@ Open DriveWire 4 using the Start Menu shortcut or the installed desktop icon.
 ---
 
 4. Choose a Serial Port
-DriveWire 4 scans the system and lists all available USB/serial ports.
+DriveWire 4 scans the system and lists all available serial ports.
 
 - Ports that are available will show a **green check mark**.
-- Select the COM port your CoCo is connected to.
+- Select the serial port your CoCo is connected to.
 - Click **Next**.
 
 At this point you may:
