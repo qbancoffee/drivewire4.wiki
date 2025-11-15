@@ -12,23 +12,23 @@ These instructions describe how to configure DriveWire 4 to communicate with a T
 
 ## Configuration Steps
 
-### 1. Launch DriveWire 4
+1. Launch DriveWire 4
 Open DriveWire 4 using the Start Menu shortcut or the installed desktop icon.
 
-### 2. Open the Simple Configuration Wizard
+2. Open the Simple Configuration Wizard
 1. In the menu bar, click **Config**.  
 2. Select **Simple Config Wizard**.  
 3. A **Welcome** dialog appears — click **Next**.
 
 ---
 
-### 3. Select the Device Type
+3. Select the Device Type
 1. On the *Select Device Type* screen, choose **CoCo 3** (click the CoCo 3 image).  
 2. Click **Next**.
 
 ---
 
-### 4. Choose a Serial Port
+4. Choose a Serial Port
 DriveWire 4 scans the system and lists all available USB/serial ports.
 
 - Ports that are available will show a **green check mark**.
@@ -43,7 +43,7 @@ The remaining steps apply if you choose **Next**.
 
 ---
 
-### 5. Set Serial Parameters (Optional)
+5. Set Serial Parameters (Optional)
 A *Choose Serial Parameters* dialog appears.
 
 Here you may configure:
@@ -58,7 +58,7 @@ Click **Next**.
 
 ---
 
-### 6. Configure Virtual MIDI Support (Optional)
+6. Configure Virtual MIDI Support (Optional)
 A dialog appears offering:
 - **Yes** — Enable DriveWire virtual MIDI  
 - **No** — Disable MIDI support  
@@ -69,7 +69,7 @@ Choose your preference and click **Next**.
 
 ---
 
-### 7. Configure Printer Options (Optional)
+7. Configure Printer Options (Optional)
 The *Printer Options* dialog offers two modes:
 - **Text Mode** — Basic plain-text output  
 - **FX-80 Mode** — Emulated Epson FX-80 dot-matrix printer output (image files)
@@ -78,7 +78,7 @@ Choose one and click **Next**.
 
 ---
 
-### 8. Complete the Configuration
+8. Complete the Configuration
 The *Configuration Complete* dialog appears.
 
 Click **Next** to finalize your setup.
@@ -87,11 +87,11 @@ DriveWire 4 is now configured for serial communication with your CoCo 3.
 
 ---
 
-## Final Step: Restart DriveWire (If MIDI Was Enabled)
+Final Step: Restart DriveWire (If MIDI Was Enabled)
 If you enabled virtual MIDI support, close and restart DriveWire 4 for MIDI functionality to become active.
 
 ---
 
-### DriveWire 4 is Ready
+DriveWire 4 is Ready
 Your system is now configured and ready to communicate with the CoCo 3 over a serial link. You can mount disks, use HDB-DOS, employ virtual printers, or use advanced features such as MIDI and networking depending on your setup.
 
