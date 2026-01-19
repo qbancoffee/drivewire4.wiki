@@ -17,7 +17,8 @@ DriveWire 4 has been tested and verified on the following operating systems and 
 | Linux (Raspberry Pi / Raspbian) | aarch64 | Working |
 | Windows 10 | x86_64 | Working |
 | Windows 11 | x86_64 | Working |
-| macOS | Any | Not currently functional |
+| macOS | aarch64 | Working |
+| macOS | x86_64 | Untested |
 
 > Note: macOS support is currently disabled due to unresolved **SWT** issues.
 
