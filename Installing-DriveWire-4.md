@@ -20,7 +20,7 @@ DriveWire 4 has been tested and verified on the following operating systems and 
 | macOS | aarch64 | Working |
 | macOS | x86_64 | Untested |
 
-> Note: macOS support is currently disabled due to unresolved **SWT** issues.
+
 
 ---
 
